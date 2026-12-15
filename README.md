@@ -32,7 +32,7 @@ agy plugin install whoisfreaks@antigravity-plugins-partners
 The plugin stays disabled until the key is set.
 
 - **Antigravity App:** turn the plugin on under **Customizations > Installed**. A setup dialog asks for the **WhoisFreaks API key**.
-- **Antigravity CLI:** run `agy plugin enable whoisfreaks`, or open `/plugin` and turn the plugin on, then enter the key in the prompt.
+- **Antigravity CLI:** start `agy`, type `/plugin`, open the **Installed** tab, select **whoisfreaks** and press Space to turn it on, then enter the key in the prompt.
 
 The key is sent to the server in the `Authorization` header. The server stores no key and uses the one sent with each request, so API usage is billed to that key.
 
