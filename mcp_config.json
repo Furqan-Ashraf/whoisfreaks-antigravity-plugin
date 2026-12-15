@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "whoisfreaks": {
+      "serverUrl": "https://mcp.whoisfreaks.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${WHOISFREAKS_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "WHOISFREAKS_API_KEY",
+          "title": "WhoisFreaks API key",
+          "description": "Your WhoisFreaks API key. New accounts get 500 free API credits on signup.",
+          "link": "https://billing.whoisfreaks.com/signup"
+        }
+      ]
+    }
+  }
+}
